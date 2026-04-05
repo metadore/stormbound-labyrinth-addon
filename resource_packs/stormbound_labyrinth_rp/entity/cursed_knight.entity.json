@@ -1,0 +1,24 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "stormbound:cursed_knight",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/wither_skeleton/wither_skeleton"
+            },
+            "geometry": {
+                "default": "geometry.skeleton"
+            },
+            "render_controllers": [
+                "controller.render.skeleton"
+            ],
+            "spawn_egg": {
+                "base_color": "#222222",
+                "overlay_color": "#990000"
+            }
+        }
+    }
+}

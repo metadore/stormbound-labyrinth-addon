@@ -1,0 +1,9 @@
+item.stormbound:storm_core.name=Storm Core
+item.stormbound:dungeon_key.name=Dungeon Key
+item.stormbound:storm_blade.name=Storm Blade
+
+entity.stormbound:fog_stalker.name=Fog Stalker
+entity.stormbound:lightning_wraith.name=Lightning Wraith
+entity.stormbound:cursed_knight.name=Cursed Knight
+entity.stormbound:princess_npc.name=Trapped Princess
+entity.stormbound:storm_dragon.name=Storm Dragon

@@ -1,0 +1,17 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:item": {
+        "description": {
+            "identifier": "stormbound:dungeon_key"
+        },
+        "components": {
+            "minecraft:icon": {
+                "texture": "dungeon_key"
+            },
+            "minecraft:display_name": {
+                "value": "item.stormbound:dungeon_key.name"
+            },
+            "minecraft:max_stack_size": 16
+        }
+    }
+}

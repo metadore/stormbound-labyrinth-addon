@@ -1,0 +1,22 @@
+{
+    "format_version": "1.13.0",
+    "minecraft:structure_template_feature": {
+        "description": {
+            "identifier": "stormbound:maze_room_feature"
+        },
+        "structure_name": "mystructure:maze_room_1",
+        "adjustment_radius": 8,
+        "facing_direction": "random",
+        "constraints": {
+            "unburied": {},
+            "block_intersection": {
+                "block_allowlist": [
+                    "minecraft:air",
+                    "minecraft:dirt",
+                    "minecraft:grass",
+                    "minecraft:stone"
+                ]
+            }
+        }
+    }
+}

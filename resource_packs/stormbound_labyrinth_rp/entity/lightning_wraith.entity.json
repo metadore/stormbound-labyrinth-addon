@@ -1,0 +1,24 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "stormbound:lightning_wraith",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/phantom"
+            },
+            "geometry": {
+                "default": "geometry.phantom"
+            },
+            "render_controllers": [
+                "controller.render.phantom"
+            ],
+            "spawn_egg": {
+                "base_color": "#00ffff",
+                "overlay_color": "#ffffff"
+            }
+        }
+    }
+}

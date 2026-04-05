@@ -1,0 +1,24 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "stormbound:princess_npc",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/villager2/professions/nitwit"
+            },
+            "geometry": {
+                "default": "geometry.villager.v2"
+            },
+            "render_controllers": [
+                "controller.render.villager.v2"
+            ],
+            "spawn_egg": {
+                "base_color": "#ffcccc",
+                "overlay_color": "#ff00ff"
+            }
+        }
+    }
+}

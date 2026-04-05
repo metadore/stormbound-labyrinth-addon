@@ -1,0 +1,15 @@
+{
+    "resource_pack_name": "Stormbound Labyrinth RP",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "storm_core": {
+            "textures": "textures/items/storm_core"
+        },
+        "dungeon_key": {
+            "textures": "textures/items/dungeon_key"
+        },
+        "storm_blade": {
+            "textures": "textures/items/storm_blade"
+        }
+    }
+}

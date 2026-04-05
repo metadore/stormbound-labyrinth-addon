@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Stormbound Labyrinth RP",
+        "description": "Resource Pack for the Stormbound Labyrinth: Dragon's Curse add-on",
+        "uuid": "c1d2e3f4-a5b6-7890-1234-56789abcdef2",
+        "version": [
+            1,
+            0,
+            0
+        ],
+        "min_engine_version": [
+            1,
+            20,
+            80
+        ]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "d1e2f3a4-b5c6-7890-1234-56789abcdef3",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ]
+}

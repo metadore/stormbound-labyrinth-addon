@@ -1,0 +1,18 @@
+{
+    "format_version": "1.14.0",
+    "sound_definitions": {
+        "stormbound.ambient.castle": {
+            "category": "ambient",
+            "sounds": [
+                "sounds/ambient/castle_spooky_1",
+                "sounds/ambient/castle_spooky_2"
+            ]
+        },
+        "stormbound.boss.roar": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/boss/dragon_roar"
+            ]
+        }
+    }
+}

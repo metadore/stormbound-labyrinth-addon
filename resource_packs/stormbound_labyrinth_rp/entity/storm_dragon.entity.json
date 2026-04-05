@@ -1,0 +1,32 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "stormbound:storm_dragon",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/dragon/dragon_exploding"
+            },
+            "geometry": {
+                "default": "geometry.dragon"
+            },
+            "animations": {
+                "flap": "animation.dragon.flap"
+            },
+            "scripts": {
+                "animate": [
+                    "flap"
+                ]
+            },
+            "render_controllers": [
+                "controller.render.dragon"
+            ],
+            "spawn_egg": {
+                "base_color": "#333333",
+                "overlay_color": "#00aaff"
+            }
+        }
+    }
+}

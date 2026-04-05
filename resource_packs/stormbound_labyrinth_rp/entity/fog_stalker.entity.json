@@ -1,0 +1,24 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "stormbound:fog_stalker",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/zombie/zombie"
+            },
+            "geometry": {
+                "default": "geometry.zombie"
+            },
+            "render_controllers": [
+                "controller.render.zombie"
+            ],
+            "spawn_egg": {
+                "base_color": "#111111",
+                "overlay_color": "#444444"
+            }
+        }
+    }
+}
